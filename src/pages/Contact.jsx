@@ -1,5 +1,6 @@
 import React from 'react';
 
+//Contact Page
 export default function Contact() {
   return (
     <div className="max-w-xl mx-auto p-6">

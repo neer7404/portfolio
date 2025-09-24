@@ -11,8 +11,10 @@ export default function App() {
   return (
     <div>
   <Router>
+    {/* Navbar */}
       <Navbar />
       <Routes>
+        {/* Pages */}
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/projects" element={<Projects />} />
